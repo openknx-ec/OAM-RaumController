@@ -209,9 +209,9 @@ if ($releaseIndication -eq "Release-Beta") {
     lib/OGM-Common/scripts/setup/reusable/Build-Step.ps1 release_PresenceWallOutside_ABSmartHouse firmware-AB-SmartHouse-PresenceWall-Outside rp2040-tp
     if (!$?) { exit 1 }
 
-    # build firmware for AB-BUT-GIR
-    lib/OGM-Common/scripts/setup/reusable/Build-Step.ps1 release_AB_BUT_GIR_ABSmartHouse firmware-AB-SmartHouse-PushButtonsForGira rp2040-tp
-    if (!$?) { exit 1 }
+    # build firmware for AB-BUT-GIR -- left out: HardwareModule.cpp setBuzzer(true) is ambiguous with OFM-Feedback 0.3.3
+    # lib/OGM-Common/scripts/setup/reusable/Build-Step.ps1 release_AB_BUT_GIR_ABSmartHouse firmware-AB-SmartHouse-PushButtonsForGira rp2040-tp
+    # if (!$?) { exit 1 }
     
 }
 
